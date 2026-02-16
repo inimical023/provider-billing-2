@@ -1,0 +1,18 @@
+{
+  "name": "medicaid-provider-backend",
+  "version": "1.0.0",
+  "description": "API for Medicaid provider spending data",
+  "type": "module",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js",
+    "seed": "node scripts/seedDb.js",
+    "enrich-names": "node scripts/enrichProviderNames.js",
+    "enrich-names:500": "node scripts/enrichProviderNames.js --limit 500"
+  },
+  "dependencies": {
+    "cors": "^2.8.5",
+    "express": "^4.21.1",
+    "sql.js": "^1.11.0"
+  }
+}
